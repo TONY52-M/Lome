@@ -1,0 +1,16 @@
+# إعداد صغير (GPU واحد صغير 8GB أو CPU قوي).
+vocab_size: 32000
+d_model: 384
+n_layers: 8
+n_heads: 6
+n_kv_heads: 2
+ffn_hidden: 1536
+max_seq_len: 1024
+n_experts: 8
+top_k: 2
+moe_ffn_hidden: 512
+n_shared_experts: 1
+first_dense_layers: 1
+moe_layer_interval: 1
+router_aux_loss_coef: 0.01
+router_z_loss_coef: 0.001

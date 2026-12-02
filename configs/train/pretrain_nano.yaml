@@ -1,0 +1,16 @@
+# تجربة سريعة على CPU/عتاد محدود:  python train.py --config configs/train/pretrain_nano.yaml --data train.bin
+mode: pretrain
+model: nano_moe
+tokenizer: tokenizer.json
+out: runs/pre_nano
+batch_size: 8
+accum: 2
+steps: 300
+lr: 1.0e-3
+min_lr: 1.0e-4
+warmup: 20
+eval_every: 100
+eval_iters: 5
+save_every: 100
+log_every: 10
+label_smoothing: 0.0

@@ -1,0 +1,15 @@
+mode: sft
+model: nano_moe
+tokenizer: tokenizer.json
+out: runs/sft_nano
+init_from: runs/pre_nano/best.pt
+batch_size: 8
+accum: 1
+steps: 200
+lr: 3.0e-4
+min_lr: 3.0e-5
+warmup: 10
+eval_every: 50
+eval_iters: 5
+save_every: 50
+log_every: 10

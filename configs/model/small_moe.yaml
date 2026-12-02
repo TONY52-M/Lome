@@ -1,0 +1,16 @@
+# GPU بذاكرة 16–24GB.
+vocab_size: 32000
+d_model: 512
+n_layers: 12
+n_heads: 8
+n_kv_heads: 4
+ffn_hidden: 2048
+max_seq_len: 2048
+n_experts: 16
+top_k: 2
+moe_ffn_hidden: 768
+n_shared_experts: 1
+first_dense_layers: 1
+moe_layer_interval: 1
+router_aux_loss_coef: 0.01
+router_z_loss_coef: 0.001

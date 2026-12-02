@@ -1,0 +1,17 @@
+# GPU بذاكرة 40–80GB (أو عدة GPUs).
+vocab_size: 32000
+d_model: 768
+n_layers: 16
+n_heads: 12
+n_kv_heads: 4
+ffn_hidden: 3072
+max_seq_len: 2048
+n_experts: 32
+top_k: 4
+moe_ffn_hidden: 512        # خبراء دقيقة الحبيبات (fine-grained)
+n_shared_experts: 1
+shared_ffn_hidden: 1024
+first_dense_layers: 2
+moe_layer_interval: 1
+router_aux_loss_coef: 0.01
+router_z_loss_coef: 0.001

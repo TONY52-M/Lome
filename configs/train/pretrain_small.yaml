@@ -1,0 +1,15 @@
+# GPU 16–24GB:  python train.py --config configs/train/pretrain_small.yaml --data train.bin
+mode: pretrain
+model: small_moe
+tokenizer: tokenizer.json
+out: runs/pre_small
+batch_size: 8
+accum: 16
+steps: 20000
+lr: 6.0e-4
+min_lr: 6.0e-5
+warmup: 1000
+eval_every: 500
+save_every: 500
+keep_last: 2
+grad_checkpointing: true
