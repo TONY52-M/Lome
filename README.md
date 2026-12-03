@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # cybersec_ai_project — Hybrid Dense + MoE Language Model (Trained from Scratch)
 
 Decoder-only Causal Transformer with **RoPE + RMSNorm + SwiGLU + GQA + KV-cache**, and **MoE** layers (Top-K Routing,
@@ -86,3 +87,7 @@ Checkpoints: `best.pt` (weights only for inference), `final.pt`, and `last.pt` (
   and the `cybersec_lm/integration.py` interface — without changing the language model.
 - Tests: `pip install -r requirements-dev.txt && pytest tests` (includes reference tests in `tests/test_reference.py`).
 - Engineering changes and what has not been verified: **`CHANGES.md`**.
+=======
+# Lome
+Lome is a local AI model designed to run efficiently on your personal device's GPU
+>>>>>>> 88a68c212b909cc34f9b9a2a48d89b99fe474d37
