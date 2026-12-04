@@ -86,7 +86,9 @@ Checkpoints: `best.pt` (weights only for inference), `final.pt`, and `last.pt` (
   and the `cybersec_lm/integration.py` interface — without changing the language model.
 - Tests: `pip install -r requirements-dev.txt && pytest tests` (includes reference tests in `tests/test_reference.py`).
 - Engineering changes and what has not been verified: **`CHANGES.md`**.
+- Project issues and what has not been resolved can be found in **`the Issues section`**.
 - The model training files are **`for testing purposes only`**. These sample data sets are not related to the project's main goal, but are used solely for verifying performance.
+- This project is still under development. I welcome your contributions and suggestions to help resolve any issues.
 
 =======
 # Lome
