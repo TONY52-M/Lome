@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # cybersec_ai_project — Hybrid Dense + MoE Language Model (Trained from Scratch)
 
 Decoder-only Causal Transformer with **RoPE + RMSNorm + SwiGLU + GQA + KV-cache**, and **MoE** layers (Top-K Routing,
