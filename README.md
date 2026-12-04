@@ -86,7 +86,8 @@ Checkpoints: `best.pt` (weights only for inference), `final.pt`, and `last.pt` (
   and the `cybersec_lm/integration.py` interface — without changing the language model.
 - Tests: `pip install -r requirements-dev.txt && pytest tests` (includes reference tests in `tests/test_reference.py`).
 - Engineering changes and what has not been verified: **`CHANGES.md`**.
-- The model training files are for testing purposes only. These sample data sets are not related to the project's main goal, but are used solely for verifying performance.
+- The model training files are **`for testing purposes only`**. These sample data sets are not related to the project's main goal, but are used solely for verifying performance.
+
 =======
 # Lome
 Lome is a local AI model designed to run efficiently on your personal device's GPU
